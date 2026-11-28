@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-28T21:11:55Z",
+  "updated": "2026-11-28T21:14:47Z",
   "next_id": 118,
   "tasks": [
     {
@@ -18798,7 +18798,7 @@
       "steps": [
         {
           "text": "План и герои",
-          "done": false
+          "done": true
         },
         {
           "text": "Сценарий",
@@ -18826,7 +18826,7 @@
         }
       ],
       "created": "2026-11-28T21:11:55Z",
-      "updated": "2026-11-28T21:11:55Z",
+      "updated": "2026-11-28T21:14:47Z",
       "started": "2026-11-28T21:11:55Z",
       "finished": null,
       "log": [
@@ -18840,6 +18840,18 @@
           "t": "2026-11-28T21:11:55Z",
           "type": "started",
           "text": "взял(а) в работу",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-28T21:14:47Z",
+          "type": "step",
+          "text": "шаг 1/7 готов: План и герои",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-28T21:14:47Z",
+          "type": "note",
+          "text": "сюжет 26 глав, 7 героев в meta.json, библия episodes/src/2026-11-28-vzyal-zhenu-dezertira.bible.md",
           "by": "Claude"
         }
       ]
