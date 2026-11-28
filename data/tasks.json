@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-28T21:27:08Z",
+  "updated": "2026-11-28T21:27:10Z",
   "next_id": 118,
   "tasks": [
     {
@@ -18794,7 +18794,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -18826,7 +18826,7 @@
         }
       ],
       "created": "2026-11-28T21:11:55Z",
-      "updated": "2026-11-28T21:27:08Z",
+      "updated": "2026-11-28T21:27:10Z",
       "started": "2026-11-28T21:11:55Z",
       "finished": null,
       "log": [
@@ -18888,6 +18888,12 @@
           "t": "2026-11-28T21:27:08Z",
           "type": "note",
           "text": "15 названий, описание, теги, 3 промпта обложек",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-28T21:27:10Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-11-28-vzyal-zhenu-dezertira",
           "by": "Claude"
         }
       ]
