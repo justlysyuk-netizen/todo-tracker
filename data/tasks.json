@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-29T00:29:38Z",
+  "updated": "2026-11-29T00:29:40Z",
   "next_id": 119,
   "tasks": [
     {
@@ -18906,7 +18906,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -18938,7 +18938,7 @@
         }
       ],
       "created": "2026-11-29T00:10:14Z",
-      "updated": "2026-11-29T00:29:38Z",
+      "updated": "2026-11-29T00:29:40Z",
       "started": "2026-11-29T00:10:14Z",
       "finished": null,
       "log": [
@@ -19000,6 +19000,12 @@
           "t": "2026-11-29T00:29:38Z",
           "type": "note",
           "text": "15 названий, 3 обложки",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-29T00:29:40Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-11-29-brat-obyavil-nagulyannoy",
           "by": "Claude"
         }
       ]
