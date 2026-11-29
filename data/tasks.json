@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-29T18:37:16Z",
+  "updated": "2026-11-29T18:37:18Z",
   "next_id": 125,
   "tasks": [
     {
@@ -19548,7 +19548,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -19580,7 +19580,7 @@
         }
       ],
       "created": "2026-11-29T18:10:26Z",
-      "updated": "2026-11-29T18:37:16Z",
+      "updated": "2026-11-29T18:37:18Z",
       "started": "2026-11-29T18:10:26Z",
       "finished": null,
       "log": [
@@ -19642,6 +19642,12 @@
           "t": "2026-11-29T18:37:16Z",
           "type": "note",
           "text": "3 обложки, 15 названий, описание, теги, закреп",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-29T18:37:18Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-11-29-sbezhala-iz-pod-venca",
           "by": "Claude"
         }
       ]
