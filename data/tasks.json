@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-30T16:11:31Z",
+  "updated": "2026-11-30T16:11:33Z",
   "next_id": 130,
   "tasks": [
     {
@@ -20072,7 +20072,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -20104,7 +20104,7 @@
         }
       ],
       "created": "2026-11-30T15:54:57Z",
-      "updated": "2026-11-30T16:11:31Z",
+      "updated": "2026-11-30T16:11:33Z",
       "started": "2026-11-30T15:54:57Z",
       "finished": null,
       "log": [
@@ -20148,6 +20148,12 @@
           "t": "2026-11-30T16:11:31Z",
           "type": "note",
           "text": "сценарий 149 203 символа, 25 глав, 266 сцен, ~3,6 ч; обложки и SEO в meta.json",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-30T16:11:33Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-11-30-vzyal-traktoristku",
           "by": "Claude"
         }
       ]
