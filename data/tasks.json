@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-11-30T06:22:35Z",
+  "updated": "2026-11-30T06:22:37Z",
   "next_id": 129,
   "tasks": [
     {
@@ -19972,7 +19972,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -20004,7 +20004,7 @@
         }
       ],
       "created": "2026-11-30T06:10:47Z",
-      "updated": "2026-11-30T06:22:35Z",
+      "updated": "2026-11-30T06:22:37Z",
       "started": "2026-11-30T06:10:47Z",
       "finished": null,
       "log": [
@@ -20054,6 +20054,12 @@
           "t": "2026-11-30T06:22:35Z",
           "type": "note",
           "text": "149 491 символ, 279 сцен, проверка пройдена; 3 обложки и SEO в meta.json",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-11-30T06:22:37Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-11-30-vzyal-plakalshchicu",
           "by": "Claude"
         }
       ]
