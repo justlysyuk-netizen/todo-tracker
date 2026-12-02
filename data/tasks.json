@@ -1,7 +1,7 @@
 {
   "version": 1,
   "title": "Трекер задач",
-  "updated": "2026-12-02T00:36:12Z",
+  "updated": "2026-12-02T00:36:14Z",
   "next_id": 134,
   "tasks": [
     {
@@ -20502,7 +20502,7 @@
       "tags": [
         "ролик"
       ],
-      "status": "in_progress",
+      "status": "queue",
       "steps": [
         {
           "text": "План и герои",
@@ -20534,7 +20534,7 @@
         }
       ],
       "created": "2026-12-02T00:10:26Z",
-      "updated": "2026-12-02T00:36:12Z",
+      "updated": "2026-12-02T00:36:14Z",
       "started": "2026-12-02T00:10:26Z",
       "finished": null,
       "log": [
@@ -20590,6 +20590,12 @@
           "t": "2026-12-02T00:36:12Z",
           "type": "note",
           "text": "144 484 символа (~3 ч 32 мин), 25 глав, 309 кадров, 3 обложки и SEO в meta.json",
+          "by": "Claude"
+        },
+        {
+          "t": "2026-12-02T00:36:14Z",
+          "type": "queued",
+          "text": "вернул(а) в очередь: сценарий готов, сборка на ПК: .venv\\Scripts\\python tools\\make_local.py 2026-12-02-vzyal-negramotnuyu",
           "by": "Claude"
         }
       ]
